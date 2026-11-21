@@ -16,3 +16,5 @@
 3. Friedman, J.H. Greedy Function Approximation: A Gradient Boosting Machine. Annals of Statistics, 29, 1189-1232 (2001).
 https://doi.org/10.1214/aos/1013203451
 4. Scott M. Lundberg and Su-In Lee. 2017. A unified approach to interpreting model predictions. In Proceedings of the 31st International Conference on Neural Information Processing Systems (NIPS'17). Curran Associates Inc., Red Hook, NY, USA, 4768–4777. https://arxiv.org/abs/1705.07874
+5. James Bergstra and Yoshua Bengio. 2012. Random search for hyper-parameter optimization. J. Mach. Learn. Res. 13, null (3/1/2012), 281–305. https://www.jmlr.org/papers/volume13/bergstra12a/bergstra12a.pdf
+6. James Bergstra, Rémi Bardenet, Yoshua Bengio, and Balázs Kégl. 2011. Algorithms for hyper-parameter optimization. In Proceedings of the 25th International Conference on Neural Information Processing Systems (NIPS'11). Curran Associates Inc., Red Hook, NY, USA, 2546–2554. https://papers.nips.cc/paper_files/paper/2011/file/86e8f7ab32cfd12577bc2619bc635690-Paper.pdf
